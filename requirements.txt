@@ -1,0 +1,4 @@
+flask
+flask-limiter
+duckduckgo_search
+gunicorn
